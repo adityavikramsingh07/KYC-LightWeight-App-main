@@ -1,0 +1,25 @@
+{
+  "name": "kyc-demo",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A small demo of an identity check: upload a document, take a selfie, wait for a reviewer.",
+  "engines": { "node": ">=20.11" },
+  "scripts": {
+    "build": "vite build web --outDir ../dist --emptyOutDir",
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "dev:web": "vite web",
+    "test": "node --test \"server/test/*.test.js\""
+  },
+  "dependencies": {
+    "express": "^5.0.0",
+    "multer": "^2.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "vite": "^7.0.0"
+  }
+}

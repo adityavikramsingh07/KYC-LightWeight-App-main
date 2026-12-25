@@ -1,0 +1,44 @@
+:root {
+  --ink: #1d2433;
+  --muted: #566076;
+  --line: #c9cfdb;
+  --accent: #3b3f9e;
+  --page: #eef0f6;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.5 system-ui, 'Noto Sans Devanagari', sans-serif; }
+main { max-width: 32rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+main.wide { max-width: 52rem; }
+header { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+h1 { font-size: 1.5rem; line-height: 1.25; margin: 0; }
+h2 { font-size: 1.25rem; margin: 0 0 .25rem; }
+form { display: grid; gap: 1rem; margin-top: 1rem; }
+fieldset, article, .status { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 1rem; margin: 0; min-width: 0; }
+legend { font-weight: 600; padding: 0 .25rem; }
+article { margin-top: 1rem; }
+article p { margin: 0 0 .75rem; }
+label input[type='password'] { display: block; width: 100%; margin-top: .25rem; padding: .6rem; border: 1px solid #868fa3; border-radius: 6px; font: inherit; }
+input[type='file'] { max-width: 100%; font: inherit; }
+.check { display: flex; gap: .6rem; align-items: flex-start; }
+.check input { width: 1.2rem; height: 1.2rem; margin-top: .15rem; flex: none; accent-color: var(--accent); }
+.help { color: var(--muted); font-size: .9rem; margin: .4rem 0 0; }
+.notice { background: #fff4d6; border-radius: 6px; padding: .5rem .75rem; margin: 1rem 0 0; }
+.error { color: #a3171f; margin: 0; }
+button { font: inherit; font-weight: 600; padding: .65rem 1.1rem; border-radius: 6px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; justify-self: start; }
+button.plain { background: #fff; color: var(--accent); }
+button.link { border: 0; background: none; color: var(--accent); padding: .25rem; text-decoration: underline; }
+button:disabled { opacity: .6; cursor: default; }
+:focus-visible { outline: 3px solid #8b90e6; outline-offset: 2px; }
+video, img { display: block; width: 100%; max-width: 20rem; border-radius: 6px; margin-bottom: .75rem; background: #dfe3ec; }
+.status { margin-top: 1rem; border-left-width: 6px; }
+.status.pending { border-left-color: #c58a00; }
+.status.approved { border-left-color: #1b7f4b; }
+.status.rejected { border-left-color: #a3171f; }
+.tag { text-transform: capitalize; }
+.tag.pending { color: #8a5f00; }
+.tag.approved { color: #1b7f4b; }
+.tag.rejected { color: #a3171f; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; }
+figure { margin: 0; }
+figcaption { font-weight: 600; margin-bottom: .25rem; }
+.actions { display: flex; gap: .75rem; }
